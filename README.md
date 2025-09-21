@@ -1,0 +1,2 @@
+# dbt_snowflake_practice
+dbt_snowflake_practice
